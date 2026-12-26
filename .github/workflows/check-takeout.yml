@@ -4,8 +4,8 @@ permissions:
   contents: read
 jobs:
   engine:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: cargo test --locked -p hd-engine
       - run: cargo test --locked -p hd-engine html_is_not_saved_as_an_archive
